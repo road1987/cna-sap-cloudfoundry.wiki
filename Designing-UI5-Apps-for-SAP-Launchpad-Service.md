@@ -4,5 +4,7 @@
 
 [Designing UI5 Apps for SAP Launchpad Service part 3](https://blogs.sap.com/2022/02/17/designing-ui5-apps-for-sap-launchpad-service-part-3/)
 
+[SAP Launchpad Service](https://help.sap.com/docs/Launchpad_Service/8c8e1958338140699bd4811b37b82ece/9db48fa44f7e4c62a01bc74c82e74e07.html?locale=en-US&q=launchpad%20service)
+
 [SAP Cloud Portal Service on Cloud Foundry](https://help.sap.com/docs/Portal_Service/ad4b9f0b14b0458cad9bd27bf435637d/5798687972fd4c2bace31c65b47f5587.html?q=portal-site)
 
