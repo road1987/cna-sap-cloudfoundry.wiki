@@ -8,3 +8,9 @@
 
 [SAP Cloud Portal Service on Cloud Foundry](https://help.sap.com/docs/Portal_Service/ad4b9f0b14b0458cad9bd27bf435637d/5798687972fd4c2bace31c65b47f5587.html?q=portal-site)
 
+
+Related library : 
+[sfd-ui-deployer](https://www.npmjs.com/package/@sap/html5-app-deployer?activeTab=versions)
+
+
+
